@@ -1,0 +1,9 @@
+Feature,Importance
+numeric__Glucose,0.2679307272238579
+numeric__BMI,0.1598475149125666
+numeric__DiabetesPedigreeFunction,0.12438079937910022
+numeric__Age,0.12135741148487539
+numeric__Insulin,0.09060439129568068
+numeric__BloodPressure,0.0849769724944234
+numeric__Pregnancies,0.07936564411025847
+numeric__SkinThickness,0.0715365390992374

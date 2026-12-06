@@ -1,0 +1,483 @@
+
+/* =========================================================
+   CREDORA — GLOBAL DESIGN SYSTEM
+   Modern Institutional Fintech
+========================================================= */
+
+/* -------------------------
+   1. DESIGN TOKENS
+------------------------- */
+
+:root {
+    --background: #F4F6F8;
+    --sidebar: #102A3A;
+    --card: #FFFFFF;
+
+    --text-primary: #263746;
+    --text-secondary: #526575;
+
+    --teal: #167C80;
+    --dark-teal: #145C59;
+    --amber: #B77935;
+    --dark-amber: #704516;
+
+    --border: #DCE4E8;
+    --info-bg: #EAF2F6;
+    --info-border: #D5E3EA;
+
+    --success-bg: #E7F4F1;
+    --success-text: #145C59;
+
+    --warning-bg: #FFF4E5;
+    --warning-text: #704516;
+
+    --error-bg: #FCEDEC;
+    --error-text: #842F2B;
+
+    --radius: 12px;
+}
+
+/* -------------------------
+   2. APPLICATION BACKGROUND
+------------------------- */
+
+.stApp {
+    background-color: var(--background) !important;
+    color: var(--text-primary) !important;
+}
+
+[data-testid="stAppViewContainer"],
+[data-testid="stMain"] {
+    background-color: var(--background) !important;
+}
+
+[data-testid="stMainBlockContainer"] {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* -------------------------
+   3. GLOBAL TYPOGRAPHY
+------------------------- */
+
+html,
+body,
+[data-testid="stAppViewContainer"] {
+    font-family: "Segoe UI", Arial, sans-serif !important;
+    font-size: 16px !important;
+}
+
+[data-testid="stMain"] p,
+[data-testid="stMain"] li {
+    color: var(--text-primary);
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+[data-testid="stMain"] h1 {
+    color: var(--text-primary) !important;
+    font-size: 32px !important;
+    font-weight: 750 !important;
+}
+
+[data-testid="stMain"] h2 {
+    color: var(--text-primary) !important;
+    font-size: 25px !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="stMain"] h3 {
+    color: var(--text-primary) !important;
+    font-size: 20px !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="stMain"] h4 {
+    color: var(--text-primary) !important;
+    font-size: 17px !important;
+    font-weight: 700 !important;
+}
+
+/* -------------------------
+   4. PAGE HEADER
+------------------------- */
+
+.page-eyebrow {
+    color: var(--teal) !important;
+    font-size: 12px !important;
+    font-weight: 800 !important;
+    letter-spacing: 1.5px !important;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.page-header-title {
+    color: var(--text-primary) !important;
+    font-size: 34px !important;
+    font-weight: 750 !important;
+    line-height: 1.25 !important;
+    margin-bottom: 10px !important;
+}
+
+.page-description {
+    color: var(--text-secondary) !important;
+    font-size: 16px !important;
+    line-height: 1.7 !important;
+    max-width: 900px;
+}
+
+.section-heading {
+    color: var(--text-primary) !important;
+    font-size: 21px !important;
+    font-weight: 750 !important;
+    margin-top: 22px;
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: var(--text-secondary) !important;
+    font-size: 14px !important;
+    line-height: 1.7;
+}
+
+/* -------------------------
+   5. SIDEBAR
+------------------------- */
+
+[data-testid="stSidebar"] {
+    background-color: var(--sidebar) !important;
+    border-right: 1px solid #294454;
+}
+
+[data-testid="stSidebar"] > div:first-child {
+    background-color: var(--sidebar) !important;
+}
+
+[data-testid="stSidebar"] * {
+    color: #FFFFFF;
+}
+
+[data-testid="stSidebar"] p {
+    color: #E1EAF0 !important;
+    font-size: 14px !important;
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: #FFFFFF !important;
+}
+
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] {
+    color: #FFFFFF;
+}
+
+/* Sidebar buttons */
+
+[data-testid="stSidebar"] div.stButton > button {
+    width: 100%;
+    min-height: 43px;
+    background-color: transparent !important;
+    color: #FFFFFF !important;
+    border: 1px solid transparent !important;
+    border-radius: 8px !important;
+    font-size: 14px !important;
+    font-weight: 600 !important;
+    text-align: left !important;
+    transition: background-color 0.2s ease;
+}
+
+[data-testid="stSidebar"] div.stButton > button * {
+    color: #FFFFFF !important;
+}
+
+[data-testid="stSidebar"] div.stButton > button:hover {
+    background-color: #294454 !important;
+    border-color: #405B6B !important;
+}
+
+[data-testid="stSidebar"] div.stButton > button:focus {
+    border-color: #91AAA0 !important;
+    box-shadow: 0 0 0 2px rgba(145, 170, 160, 0.25);
+}
+
+/* -------------------------
+   6. MAIN BUTTONS
+------------------------- */
+
+[data-testid="stMain"] div.stButton > button {
+    min-height: 44px;
+    background-color: var(--teal) !important;
+    color: #FFFFFF !important;
+    border: 1px solid var(--dark-teal) !important;
+    border-radius: 8px !important;
+    font-size: 15px !important;
+    font-weight: 650 !important;
+    transition: background-color 0.2s ease;
+}
+
+[data-testid="stMain"] div.stButton > button * {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stMain"] div.stButton > button:hover {
+    background-color: var(--dark-teal) !important;
+    border-color: var(--dark-teal) !important;
+}
+
+[data-testid="stMain"] div.stButton > button:focus-visible {
+    outline: 3px solid rgba(22, 124, 128, 0.25) !important;
+    outline-offset: 2px;
+}
+
+[data-testid="stMain"] div.stButton > button:disabled {
+    background-color: var(--border) !important;
+    color: var(--text-secondary) !important;
+    border-color: var(--border) !important;
+    opacity: 1 !important;
+}
+
+[data-testid="stMain"] div.stButton > button:disabled * {
+    color: var(--text-secondary) !important;
+}
+
+/* -------------------------
+   7. INPUTS AND SELECT BOXES
+------------------------- */
+
+[data-testid="stWidgetLabel"] p {
+    color: var(--text-primary) !important;
+    font-size: 14px !important;
+    font-weight: 650 !important;
+}
+
+[data-baseweb="input"],
+[data-baseweb="select"] > div,
+[data-baseweb="textarea"] {
+    background-color: var(--card) !important;
+    border-color: var(--border) !important;
+    border-radius: 8px !important;
+}
+
+[data-baseweb="input"] input,
+[data-baseweb="textarea"] textarea {
+    color: var(--text-primary) !important;
+    font-size: 15px !important;
+}
+
+[data-baseweb="select"] * {
+    color: var(--text-primary) !important;
+}
+
+[data-baseweb="popover"],
+[data-baseweb="menu"] {
+    background-color: var(--card) !important;
+}
+
+[data-baseweb="menu"] li {
+    color: var(--text-primary) !important;
+    font-size: 14px !important;
+}
+
+/* -------------------------
+   8. METRIC CARDS
+------------------------- */
+
+[data-testid="stMetric"] {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 17px;
+}
+
+[data-testid="stMetricLabel"] p {
+    color: var(--text-secondary) !important;
+    font-size: 13px !important;
+    font-weight: 650 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--text-primary) !important;
+    font-size: 28px !important;
+    font-weight: 750 !important;
+}
+
+[data-testid="stMetricDelta"] {
+    font-size: 13px !important;
+}
+
+/* -------------------------
+   9. DATA TABLES
+------------------------- */
+
+[data-testid="stDataFrame"] {
+    background-color: var(--card) !important;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+[data-testid="stTable"] {
+    background-color: var(--card) !important;
+}
+
+[data-testid="stDataFrame"] * {
+    font-size: 13px;
+}
+
+/* -------------------------
+   10. CARDS
+------------------------- */
+
+.credora-card {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    color: var(--text-primary);
+}
+
+.credora-card-title {
+    color: var(--text-primary);
+    font-size: 17px;
+    font-weight: 750;
+}
+
+.credora-card-description {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* -------------------------
+   11. INFO PANELS
+------------------------- */
+
+.credora-note {
+    background-color: var(--info-bg);
+    border: 1px solid var(--info-border);
+    border-left: 4px solid var(--teal);
+    border-radius: 9px;
+    padding: 17px 20px;
+    color: var(--text-primary);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.credora-success {
+    background-color: var(--success-bg);
+    border: 1px solid #C7E4DC;
+    border-radius: 9px;
+    padding: 16px 19px;
+    color: var(--success-text);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.credora-warning {
+    background-color: var(--warning-bg);
+    border: 1px solid #EBD5B5;
+    border-radius: 9px;
+    padding: 16px 19px;
+    color: var(--warning-text);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.credora-error {
+    background-color: var(--error-bg);
+    border: 1px solid #EBCBC8;
+    border-radius: 9px;
+    padding: 16px 19px;
+    color: var(--error-text);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* -------------------------
+   12. DIVIDERS AND CAPTIONS
+------------------------- */
+
+[data-testid="stMain"] hr {
+    border-color: var(--border) !important;
+}
+
+[data-testid="stCaptionContainer"] p {
+    color: var(--text-secondary) !important;
+    font-size: 13px !important;
+    line-height: 1.6 !important;
+}
+
+/* -------------------------
+   13. EXPANDERS
+------------------------- */
+
+[data-testid="stExpander"] {
+    background-color: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+[data-testid="stExpander"] summary {
+    color: var(--text-primary) !important;
+    font-size: 15px !important;
+    font-weight: 650 !important;
+}
+
+/* -------------------------
+   14. CHECKBOXES AND RADIO
+------------------------- */
+
+[data-testid="stCheckbox"] label,
+[data-testid="stRadio"] label {
+    color: var(--text-primary) !important;
+    font-size: 14px !important;
+}
+
+/* -------------------------
+   15. DOWNLOAD BUTTONS
+------------------------- */
+
+[data-testid="stDownloadButton"] button {
+    background-color: var(--dark-teal) !important;
+    color: #FFFFFF !important;
+    border: 1px solid var(--dark-teal) !important;
+    border-radius: 8px !important;
+    font-size: 14px !important;
+    font-weight: 650 !important;
+}
+
+[data-testid="stDownloadButton"] button * {
+    color: #FFFFFF !important;
+}
+
+/* -------------------------
+   16. RESPONSIVE DESIGN
+------------------------- */
+
+@media (max-width: 768px) {
+    [data-testid="stMainBlockContainer"] {
+        padding: 1.2rem 1rem 2rem;
+    }
+
+    .page-header-title {
+        font-size: 27px !important;
+    }
+
+    [data-testid="stMain"] h1 {
+        font-size: 27px !important;
+    }
+
+    [data-testid="stMain"] h2 {
+        font-size: 22px !important;
+    }
+
+    .section-heading {
+        font-size: 18px !important;
+    }
+
+    [data-testid="stMetricValue"] {
+        font-size: 23px !important;
+    }
+}

@@ -1,0 +1,10 @@
+[
+    "numeric__Pregnancies",
+    "numeric__Glucose",
+    "numeric__BloodPressure",
+    "numeric__SkinThickness",
+    "numeric__Insulin",
+    "numeric__BMI",
+    "numeric__DiabetesPedigreeFunction",
+    "numeric__Age"
+]
